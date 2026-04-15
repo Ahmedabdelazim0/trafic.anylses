@@ -1,0 +1,6 @@
+pandas==2.3.3
+numpay
+plotly
+dash
+matplotlib
+seaborn
